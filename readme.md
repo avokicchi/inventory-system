@@ -1,5 +1,7 @@
 A backpack for your Ren'Py game: a grid of slots the player can open, look through and rearrange, with items of different sizes. Made with Ren'Py 8.2.
 
+![The bag open, with an item's details beside it](screenshot.png)
+
 ## installation:
 
 * Drop the `game/inventory/` folder into your own game/ folder.
