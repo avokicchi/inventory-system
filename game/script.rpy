@@ -2,6 +2,7 @@
 # part of the library: it shows how a game uses it.
 
 define e = Character("Chip")
+image scene_bedroom = "images/backgrounds/bedroom.jpg"
 
 # Several notifications at once, where Ren'Py shows one at a time.
 define inventory.stack_notifications = True
@@ -42,7 +43,7 @@ label start:
                 "toothbrush", "phone", "medicine", "wallet", "keychain", "clothespile"):
             inventory.bag.add(i)
 
-    scene bg room
+    scene scene_bedroom
 
     e "This is the inventory demo."
 

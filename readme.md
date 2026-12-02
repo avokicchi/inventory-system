@@ -138,7 +138,7 @@ The code is mine too, and it's under the MIT license (see `LICENSE`, or `game/in
 
 The art (the bag, the slots and all the item pictures in `game/inventory/images/`) was drawn by me, Cachecat (https://github.com/avokicchi).
 
-You can use it in your own games, commercial ones too, and change it, as long as you credit me: it's under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Something like "Inventory art by Cachecat" in your credits is plenty.
+You can use it in your own games, commercial ones too, and change it, as long as you credit me: it's under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Something like "Inventory art by Cachecat" in your credits is plenty. The demo's bedroom (`game/images/backgrounds/bedroom.jpg`) is under the same license, and was generated with PixelLab.
 
 The sounds in `game/inventory/audio/` are from freesound.org, converted to .ogg:
 
